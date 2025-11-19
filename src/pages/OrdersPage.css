@@ -123,8 +123,9 @@
 }
 
 .orders-page .product-name {
-  font-weight: 700;
+  font-weight: 800;
   margin-bottom: 5px;
+  color: var(--warna-text-skin);
 }
 
 .orders-page .product-delivery-date {
@@ -140,7 +141,8 @@
   width: 140px;
   height: 36px;
   border-radius: 5px;
-
+  background-color: var(--warna-main-bg);
+  color: var(--warna-text-skin);
   display: flex;
   align-items: center;
   justify-content: center;
@@ -159,6 +161,9 @@
   width: 100%;
   font-size: 14px;
   padding: 8px;
+  background-color: var(--warna-text-skin);
+  color: var(--warna-main-bg);
+  font-weight: 600;
 }
 
 @media (max-width: 800px) {
