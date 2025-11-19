@@ -1,3 +1,8 @@
+:root {
+  --warna-main-bg: #222052;
+  --warna-text-skin: #d2b48c;
+}
+
 .checkout-page {
   max-width: 1100px;
   padding-left: 30px;
@@ -69,7 +74,7 @@
 }
 
 .checkout-page .delivery-date {
-  color: rgb(25, 135, 84);
+  color: var(--warna-main-bg);
   font-weight: 700;
   font-size: 19px;
   margin-top: 5px;
@@ -107,6 +112,7 @@
 .checkout-page .product-name {
   font-weight: 700;
   margin-bottom: 8px;
+  color: var(--warna-text-skin)
 }
 
 .checkout-page .product-price {
@@ -117,6 +123,10 @@
 
 .checkout-page .product-quantity .link-primary {
   margin-left: 3px;
+  color: var(--warna-main-bg);
+  background-color: var(--warna-text-skin);
+  padding: 2px 5px;
+  border-radius: 5px;
 }
 
 @media (max-width: 1000px) {
@@ -192,7 +202,7 @@
 }
 
 .checkout-page .total-row {
-  color: rgb(25, 135, 84);
+  color: var(--warna-main-bg);
   font-weight: 700;
   font-size: 18px;
 
@@ -205,7 +215,8 @@
   padding-top: 12px;
   padding-bottom: 12px;
   border-radius: 5px;
-
+  background-color: var(--warna-main-bg);
+  color: var(--warna-text-skin);
   margin-top: 20px;
   margin-bottom: 19px;
 }
