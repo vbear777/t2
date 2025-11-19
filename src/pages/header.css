@@ -86,7 +86,7 @@
   flex: 1;
   width: 75%;
   font-size: 1rem;
-  height: 36px;
+  height: 37px;
   padding-left: 15px;
   border: none;
   border-top-left-radius: 5px;
@@ -101,7 +101,8 @@
 .header .search-button {
   background-color: var(--warna-text-skin);
   width: 10%;
-  height: 38px;
+  height: 39px;
+  border-color: var(--warna-text-skin);
   border-top-right-radius: 5px;
   border-bottom-right-radius: 5px;
   border-top-left-radius: 0px;
@@ -111,8 +112,11 @@
 }
 
 .header .search-icon {
-  height: 20px;
-  justify-content: start;
+  justify-content: center;
+  align-items: center;
+  width: 90%;
+  height: fit-content;
+  align-self: center;
 }
 
 .header .right-section {
@@ -158,9 +162,8 @@
   color: var(--warna-text-skin);
   font-size: 1rem;
   font-weight: 700;
-
   position: absolute;
-  top: 5px;
+  top: 7px;
   right: 46px;
 
   width: 26px;
