@@ -1,3 +1,9 @@
+
+:root {
+  --warna-main-bg: #222052;
+  --warna-text-skin: #d2b48c;
+}
+
 .home-page {
   margin-top: 60px;
 }
@@ -112,7 +118,7 @@
 }
 
 .home-page .product-rating-count {
-  color: rgb(25, 135, 84);
+  color: black;
   cursor: auto;
   margin-top: 3px;
 }
@@ -131,7 +137,7 @@
 }
 
 .home-page .added-to-cart {
-  color: rgb(25, 135, 84);
+  color: rgb(14, 41, 28);
   font-size: 16px;
 
   display: flex;
@@ -151,7 +157,16 @@
 
 .home-page .add-to-cart-button {
   width: 100%;
-  padding: 8px;
-  height: 34px;
+  padding: 8px 20px;
+  height: auto;
   margin-top: 1px;
+  background: var(--warna-main-bg);
+  color: var(--warna-text-skin);
+  align-items: center;
+  transition: all 0.1s ease;
+}
+
+
+.home-page .add-to-cart-button:hover {
+  transform: scale(1.05);
 }

@@ -1,6 +1,14 @@
+
+:root {
+  --warna-main-bg: #222052;
+  --warna-text-skin: #d2b48c;
+}
+
+
+
 .header {
-  background-color: rgb(8, 79, 45);
-  color: white;
+  background-color: var(--warna-main-bg);
+  color: var(--warna-text-skin);
   padding-left: 15px;
   padding-right: 15px;
 
@@ -17,6 +25,11 @@
 
 .header .left-section {
   width: 208px;
+}
+
+.logo {
+  width: 80px;
+  height: fit-content;
 }
 
 @media (max-width: 800px) {
@@ -60,40 +73,46 @@
 }
 
 .header .middle-section {
-  flex: 1;
   max-width: 850px;
+  width: 400px;
   margin-left: 10px;
   margin-right: 10px;
   display: flex;
+  align-items: center;
+  justify-content: center;
 }
 
 .header .search-bar {
   flex: 1;
-  width: 0;
-  font-size: 16px;
-  height: 38px;
+  width: 75%;
+  font-size: 1rem;
+  height: 36px;
   padding-left: 15px;
   border: none;
   border-top-left-radius: 5px;
   border-bottom-left-radius: 5px;
   border-top-right-radius: 0;
   border-bottom-right-radius: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
 }
 
 .header .search-button {
-  background-color: rgb(186, 255, 190);
-  border: none;
-  width: 45px;
-  height: 40px;
+  background-color: var(--warna-text-skin);
+  width: 10%;
+  height: 38px;
   border-top-right-radius: 5px;
   border-bottom-right-radius: 5px;
-  flex-shrink: 0;
+  border-top-left-radius: 0px;
+  border-bottom-left-radius: 0px;
+  display: flex;
+  justify-content: center;
 }
 
 .header .search-icon {
   height: 20px;
-  margin-left: 0px;
-  margin-top: 3px;
+  justify-content: start;
 }
 
 .header .right-section {
@@ -104,7 +123,7 @@
 }
 
 .header .orders-link {
-  color: white;
+  color: var(--warna-text-skin);
 
   display: flex;
   align-items: center;
@@ -119,14 +138,14 @@
 }
 
 .header .cart-link {
-  color: white;
+  color: var(--warna-text-skin);
   display: flex;
   align-items: center;
   position: relative;
 }
 
 .header .cart-icon {
-  width: 38px;
+  width: 40px;
 }
 
 .header .cart-text {
@@ -136,12 +155,12 @@
 }
 
 .header .cart-quantity {
-  color: rgb(8, 79, 45);
-  font-size: 14px;
+  color: var(--warna-text-skin);
+  font-size: 1rem;
   font-weight: 700;
 
   position: absolute;
-  top: 8.5px;
+  top: 5px;
   right: 46px;
 
   width: 26px;
