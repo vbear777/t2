@@ -6,6 +6,7 @@
 
 
 
+
 .header {
   background-color: var(--warna-main-bg);
   color: var(--warna-text-skin);
@@ -24,7 +25,7 @@
 }
 
 .header .left-section {
-  width: 208px;
+  width: 220px;
 }
 
 .logo {
