@@ -16,6 +16,16 @@
 .tracking-page .back-to-orders-link {
   display: inline-block;
   margin-bottom: 30px;
+  color: var(--warna-text-skin);
+  background-color: var(--warna-main-bg);
+  padding: 5px 12px;
+  border-radius: 5px;
+  font-weight: 700;
+  transition: all 0.3s ease;
+}
+
+.tracking-page .back-to-orders-link:hover {
+  transform: scale(1.03);
 }
 
 .tracking-page .delivery-date {
@@ -44,7 +54,8 @@
 }
 
 .tracking-page .current-status {
-  color: rgb(25, 135, 84);
+  color: var(--warna-text-skin);
+  font-weight: 800;
 }
 
 @media (max-width: 575px) {
@@ -67,7 +78,7 @@
 .tracking-page .progress-bar-container {
   height: 25px;
   width: 100%;
-
+  
   border: 1px solid rgb(200, 200, 200);
   border-radius: 50px;
   overflow: hidden;
@@ -75,7 +86,7 @@
 
 .tracking-page .progress-bar {
   height: 100%;
-  background-color: rgb(25, 135, 84);
+  background-color: var(--warna-text-skin);
   border-radius: 50px;
   width: 50%;
 }
