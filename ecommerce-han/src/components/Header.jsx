@@ -15,7 +15,7 @@ export function Header({ cart }){
                 <img className="logo"
                     src="images/hclogo.png" />
                 <img className="mobile-logo"
-                    src="images/hclogo" />
+                    src="images/hclogo.png" />
                 </Link>
            </div>
             <div className="middle-section">
