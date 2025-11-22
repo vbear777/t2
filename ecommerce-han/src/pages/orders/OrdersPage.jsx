@@ -5,6 +5,7 @@ import { Header } from '../../components/Header';
 import { formatMoney } from '../../utils/money';
 import './OrdersPage.css';
 
+
 export function OrdersPage({ cart }){
     const [orders, setOrders] = useState([]);
 
@@ -71,7 +72,7 @@ export function OrdersPage({ cart }){
                                                 </div>
 
                                                 <div className="product-actions">
-                                                <a href="/tracking">
+                                                <a href={`/tracking/${order.id}/${orderProduct.product.id}`}>
                                                     <button className="track-package-button button-secondary">
                                                     Track package
                                                     </button>
