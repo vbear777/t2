@@ -34,8 +34,13 @@
   margin-bottom: 10px;
 }
 
+.tracking-page .product-contact {
+  color: var(--warna-text-skin);
+}
+
 .tracking-page .product-info {
   margin-bottom: 3px;
+  margin-top: 3px;
 }
 
 .tracking-page .product-image {

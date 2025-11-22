@@ -49,6 +49,10 @@ export function TrackingPage(){
                     Arriving on Monday, June 13
                     </div>
 
+                    <div className="product-contact">
+                        Ask on Email: hanifwalian@gmail.com
+                    </div>
+
                     <div className="product-info">
                         {orderProduct.product.name}
                     </div>
