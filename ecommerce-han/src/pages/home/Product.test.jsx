@@ -13,14 +13,14 @@ describe('Product component', () => {
     beforeEach(() => {
         product = {
             id: "e43638ce-6aa0-4b85-b27f-e1d07eb678c6",
-            image: "images/products/athletic-cotton-socks-6-pairs.jpg",
-            name: "Black and Gray Athletic Cotton Socks - 6 Pairs",
+            image: "images/products/casiogbd200.jpg",
+            name: "Casio G-Shock 200BDR 1DR",
             rating: {
                 stars: 4.5,
-                count: 87
+                count: 89
             },
-            priceCents: 1090,
-            keywords: ["socks", "sports", "apparel"]
+            priceCents: 11876,
+            keywords: ["watch", "handwatch"]
         };
 
         loadCart = vi.fn();
@@ -29,23 +29,23 @@ describe('Product component', () => {
         render(<Product product={product} loadCart={loadCart} />);
 
         expect(
-            screen.getByText('Black and Gray Athletic Cotton Socks - 6 Pairs')
+            screen.getByText('Casio G-Shock 200BDR 1DR')
         ).toBeInTheDocument();
 
         expect(
-            screen.getByText('$10.90')
+            screen.getByText('$118.76')
         ).toBeInTheDocument();
 
         expect(
             screen.getByTestId('product-image')
-        ).toHaveAttribute('src', 'images/products/athletic-cotton-socks-6-pairs.jpg');
+        ).toHaveAttribute('src', 'images/products/casiogbd200.jpg');
 
         expect(
             screen.getByTestId('product-rating-stars-image')
         ).toHaveAttribute('src', 'images/ratings/rating-45.png');
 
         expect(
-            screen.getByText('87')
+            screen.getByText('89')
         ).toBeInTheDocument();
     });
 

@@ -6,7 +6,17 @@ import { ProductsGrid } from './ProductsGrid';
 
 export function HomePage({ cart, loadCart }) {
     const [products, setProducts] = useState([]); 
+/*
+    useEffect(() => {
+    const reset = async () => {
+        await axios.post('/api/reset');
+        console.log("Database reset!");
+    };
 
+    reset();
+    }, []);
+
+*/
     useEffect(() => {
         const getHomeData = async () => {
         const response = await axios.get('/api/products');

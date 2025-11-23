@@ -46,7 +46,7 @@ export function TrackingPage(){
                     </a>
                     
                     <div className="delivery-date">
-                    Arriving on Monday, June 13
+                    Arriving on {dayjs(orderProduct.estimatedDeliveryTimeMs).format('dddd, MMMM D')}
                     </div>
 
                     <div className="product-contact">

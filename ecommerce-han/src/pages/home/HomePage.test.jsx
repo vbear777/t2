@@ -18,25 +18,25 @@ describe('HomePage Component', () => {
                 return {
                     data: [{
                         id: "e43638ce-6aa0-4b85-b27f-e1d07eb678c6",
-                        image: "images/products/athletic-cotton-socks-6-pairs.jpg",
-                        name: "Black and Gray Athletic Cotton Socks - 6 Pairs",
+                        image: "images/products/casiogbd200.jpg",
+                        name: "Casio G-Shock 200BDR 1DR",
                         rating: {
                         stars: 4.5,
-                        count: 87
+                        count: 89
                         },
-                        priceCents: 1090,
-                        keywords: ["socks", "sports", "apparel"]
+                        priceCents: 11876,
+                        keywords: ["watch", "handwatch"]
                     },
                     {
-                        id: "15b6fc6f-327a-4ec4-896f-486349e85a3d",
-                        image: "images/products/intermediate-composite-basketball.jpg",
-                        name: "Intermediate Size Basketball",
-                        rating: {
-                        stars: 4,
-                        count: 127
+                        "id": "15b6fc6f-327a-4ec4-896f-486349e85a3d",
+                        "image": "images/products/garmin.jpg",
+                        "name": "Garmin Instinct 2",
+                        "rating": {
+                        "stars": 3.5,
+                        "count": 127
                         },
-                        priceCents: 2095,
-                        keywords: ["sports", "basketballs"]
+                        "priceCents": 34784,
+                        "keywords": ["watch", "handwatch"]
                     }]
                 };
             }
@@ -55,12 +55,12 @@ describe('HomePage Component', () => {
 
         expect(
             within(productContainers[0])
-                .getByText('Black and Gray Athletic Cotton Socks - 6 Pairs')
+                .getByText('Casio G-Shock 200BDR 1DR')
         ).toBeInTheDocument();
 
         expect(
             within(productContainers[1])
-                .getByText('Intermediate Size Basketball')
+                .getByText('Garmin Instinct 2')
         ).toBeInTheDocument();
     });
 });
