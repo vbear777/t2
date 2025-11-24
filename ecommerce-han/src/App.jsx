@@ -5,6 +5,7 @@ import { HomePage } from './pages/home/HomePage';
 import { CheckoutPage } from './pages/checkout/CheckoutPage';
 import { OrdersPage } from './pages/orders/OrdersPage';
 import { TrackingPage } from './pages/TrackingPage';
+import { SearchPage } from './pages/home/SearchPage';
 import './App.css'
 
 
@@ -26,6 +27,7 @@ function App() {
         <Route path="checkout" element={<CheckoutPage cart={cart} loadCart={loadCart} />} />
         <Route path="orders" element={<OrdersPage cart={cart} />} />
         <Route path="tracking/:orderId/:productId" element={<TrackingPage cart={cart} />} />
+        <Route path="/search" element={<SearchPage  cart={cart} loadCart={loadCart} />  } />
       </Routes>
   )
 }

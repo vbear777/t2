@@ -122,12 +122,13 @@
 }
 
 .checkout-page .product-quantity .link-primary {
-  margin-left: 3px;
+  margin-left: 20px;
   color: var(--warna-main-bg);
   background-color: var(--warna-text-skin);
   padding: 2px 5px;
   border-radius: 5px;
 }
+
 
 @media (max-width: 1000px) {
   .checkout-page .delivery-options {

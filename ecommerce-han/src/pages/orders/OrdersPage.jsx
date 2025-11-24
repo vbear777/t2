@@ -23,6 +23,9 @@ export function OrdersPage({ cart }){
 
             <div className="orders-page">
                 <div className="page-title">Your Orders</div>
+                <div className="page-text">
+                    <h5><i>Disclaimer: There is no transaction at all on this web, all pictures was used under Pixabay license permit, tell me anything you want on my email: hanifwalian@gmail.com, have a nice day.</i></h5>
+                </div>
 
                 <div className="orders-grid">
                     {orders.map((order) => {
